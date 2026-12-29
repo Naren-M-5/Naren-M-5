@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:2563EB,75:7C3AED,100:06B6D4&height=180&section=header&text=NAREN%20M&fontSize=58&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&desc=AI%2FML%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20%E2%80%A2%20BUILDER&descSize=18&descAlignY=66&descAlign=50" width="100%" alt="Naren M Header">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Turning+problems+into+projects.;Turning+projects+into+products.;I+don't+just+learn+technology.;I+build+with+it.;Think+it.+Build+it.+Break+it.;Fix+it.+Ship+it.+Repeat.;Had+an+idea.;Couldn't+leave+it+alone." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=36&lines=Turning+problems+into+projects.;Turning+projects+into+products.;I+don't+just+learn+technology.;I+build+with+it.;Think+it.+Build+it.+Break+it.;Fix+it.+Ship+it.+Repeat.;Had+an+idea.;Couldn't+leave+it+alone." alt="Typing SVG" />
 
-<br><br>
+<br>
 
 <a href="https://www.linkedin.com/in/naren007/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:narenm0305@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -13,18 +13,16 @@
 
 </div>
 
----
-
 <div align="center">
 
-## `whoami`
+<img src="./assets/whoami.svg" width="100%" alt="Applied AI and Backend Developer · Open to internships" />
 
-### 3rd-year B.Tech CSBS student at Panimalar Engineering College, Chennai 🇮🇳
+I build Python APIs and AI tools that help people investigate payment timeouts, understand home sensor alerts and plan study sessions.
 
-I build Python APIs and applied AI tools for payment recovery, home monitoring and study planning.  
-**Class of 2028** · Open to applied AI and software engineering internships.
+**B.Tech in Computer Science and Business Systems · Class of 2028**  
+Panimalar Engineering College · Chennai, India
 
-
+**Seeking applied AI and software engineering internships** in Chennai, Bengaluru or remotely.
 
 </div>
 

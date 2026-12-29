@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" role="img" aria-labelledby="title">
+<title id="title">Applied AI &amp; Backend Developer · Open to internships</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#081e34"/><stop offset=".62" stop-color="#0a1326"/><stop offset="1" stop-color="#211641"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#218eb5"/><stop offset=".55" stop-color="#263753"/><stop offset="1" stop-color="#9269ec"/></linearGradient>
+<pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><path d="M29 0H0V29" fill="none" stroke="#91b5fc" opacity=".11"/></pattern>
+<style>@media(prefers-reduced-motion:no-preference){#cursor{animation:blink 1.6s steps(2,end) infinite}@keyframes blink{50%{opacity:.15}}}</style>
+</defs>
+<rect x="1" y="1" width="898" height="172" rx="19" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="172" rx="19" fill="url(#grid)"/>
+<g font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="24" fill="#60e5ff"><text x="33" y="48">&gt; whoami</text><rect id="cursor" x="156" y="49" width="15" height="3" fill="#60e5ff"/></g>
+<text x="31" y="102" font-family="Inter,Arial,DejaVu Sans,sans-serif" font-weight="700" font-size="39" letter-spacing="-1" fill="#f4f8ff">Applied AI &amp; Backend Developer</text>
+<circle cx="42" cy="139" r="12" fill="#47efb1" opacity=".15"/><circle cx="42" cy="139" r="6" fill="#54ebb4"/>
+<text x="62" y="146" font-family="Inter,Arial,DejaVu Sans,sans-serif" font-size="22" fill="#a0f3d6">Open to internships</text>
+<g fill="none" stroke-width="2" transform="translate(799 87)">
+<ellipse rx="73" ry="28" transform="rotate(-35)" stroke="#5dcfff"/><ellipse rx="73" ry="28" transform="rotate(35)" stroke="#aa87ff"/><circle r="59" stroke="#a9baff" opacity=".3" stroke-dasharray="3 7"/><circle r="19" fill="#9973ff" opacity=".25"/><circle r="9" fill="#d9cfff"/><circle cx="60" cy="-42" r="5" fill="#83faff"/><circle cx="-60" cy="-42" r="5" fill="#c8a7ff"/></g></svg>
