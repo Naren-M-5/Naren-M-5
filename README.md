@@ -15,6 +15,8 @@
 
 <div align="center">
 
+## WHOAMI
+
 ### Applied AI & Backend Developer
 
 I build Python APIs and AI tools for payment recovery, home monitoring and study planning.
