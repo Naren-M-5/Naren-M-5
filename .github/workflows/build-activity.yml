@@ -3,12 +3,11 @@ name: Generate Build Activity
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "7 2,14 * * *"
   push:
     paths:
       - "scripts/generate_activity.py"
       - ".github/workflows/build-activity.yml"
-      - "README.md"
       - "assets/goku.png"
       - "assets/goku.jpg"
       - "assets/goku.jpeg"
