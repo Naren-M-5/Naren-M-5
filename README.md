@@ -247,39 +247,11 @@ Every contribution fuels a bigger tomorrow.
 
 ## 📊 GITHUB STATS
 
-<p>
-A quick snapshot of my coding activity and language usage.
-</p>
+<p>GitHub activity and primary languages across public, non-fork repositories.</p>
 
-<br>
+<a href="./assets/profile-stats.svg"><img src="./assets/profile-stats.svg" alt="GitHub contributions, pull requests, issues, reviews and top languages by repository count" width="100%" /></a>
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Naren-M-5&theme=github_dark"
-  alt="GitHub Stats"
-  width="100%" />
-
-</td>
-<td width="50%" align="center">
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Naren-M-5&theme=github_dark"
-  alt="Top Languages"
-  width="100%" />
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Naren-M-5&theme=github_dark"
-  alt="GitHub Profile Details"
-  width="100%" />
+<sub>Updated twice daily · Times shown in IST · <a href="https://github.com/Naren-M-5/Naren-M-5/actions/workflows/build-activity.yml">Refresh history</a></sub>
 
 </div>
 
