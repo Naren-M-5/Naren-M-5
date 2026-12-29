@@ -1,45 +1,266 @@
-# Naren M
+<div align="center">
 
-**Applied AI & Python backend development** · Chennai, India
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:2563EB,75:7C3AED,100:06B6D4&height=180&section=header&text=NAREN%20M&fontSize=58&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&desc=AI%2FML%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20%E2%80%A2%20BUILDER&descSize=18&descAlignY=66&descAlign=50" width="100%" alt="Naren M Header">
 
-I build Python APIs and AI tools that help people make decisions when the evidence is incomplete. In REWIND, for example, an AI agent can investigate a payment timeout, but only deterministic rules can authorize a refund.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Turning+problems+into+projects.;Turning+projects+into+products.;I+don't+just+learn+technology.;I+build+with+it.;Think+it.+Build+it.+Break+it.;Fix+it.+Ship+it.+Repeat.;Had+an+idea.;Couldn't+leave+it+alone." alt="Typing SVG" />
 
-I'm studying Computer Science and Business Systems at Panimalar Engineering College (B.Tech, 2028). **Open to applied AI and software engineering internships** in Chennai, Bengaluru, or remotely.
+<br><br>
 
-[LinkedIn](https://www.linkedin.com/in/naren007/) · [Devpost](https://devpost.com/nen638057) · [LeetCode](https://leetcode.com/u/Naren-M/) · [Codeforces](https://codeforces.com/profile/Naren_M)
+<a href="https://www.linkedin.com/in/naren007/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:narenm0305@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/Naren-M-5"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<img src="https://komarev.com/ghpvc/?username=Naren-M-5&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="Profile Views">
 
-## Selected projects
+</div>
 
-### [REWIND](https://github.com/Naren-M-5/rewind) · Payment recovery
+---
 
-What happens when a checkout times out after the customer has paid? REWIND checks PayPal, merchant records, and delivery status before choosing a refund, redelivery, or human review. Stable request IDs guard against duplicate actions.
+<div align="center">
 
-- Verified three [PayPal Sandbox scenarios](https://github.com/Naren-M-5/rewind/tree/main/docs/sandbox-evidence), including a confirmed refund.
-- Evaluated the investigator with Qwen3 8B through Ollama. It passed [all six local model cases](https://github.com/Naren-M-5/rewind/blob/main/docs/ai-evidence/ai-eval-qwen3-6-of-6.json).
-- Compared [DistilBERT with logistic regression](https://github.com/Naren-M-5/rewind/blob/main/ml_experiment/results_comparison.md) in a separate experiment on 50 synthetic cases.
+## `whoami`
 
-`Python` `FastAPI` `SQLite` `Pydantic` `Ollama` · [PayPal AI Hackathon submission](https://devpost.com/software/rewind-evidence-first-payment-recovery)
+### 3rd-year B.Tech CSBS student at Panimalar Engineering College, Chennai 🇮🇳
 
-### [GuardianMesh](https://github.com/Naren-M-5/GuardianMesh) · Explainable home monitoring
+I build software and AI-powered systems — turning ideas into working products.  
+Currently focused on **AI/ML**, **Software Engineering**, **AI Agents**, **DSA** and **Problem Solving**.
 
-GuardianMesh groups device events into a timeline and explains which signals raised the risk score. Homeowners can see how removing an event would change the assessment. Only patterns they confirm as benign influence the household baseline.
+<table>
+<tr>
+<td align="center" width="25%">
+<b>AI/ML</b><br>
+<sub>Intelligent systems, agents, automation</sub>
+</td>
+<td align="center" width="25%">
+<b>Software</b><br>
+<sub>Web apps, APIs, backend systems</sub>
+</td>
+<td align="center" width="25%">
+<b>Problem Solving</b><br>
+<sub>DSA, algorithms, optimization</sub>
+</td>
+<td align="center" width="25%">
+<b>Building</b><br>
+<sub>Ideas into shipped products</sub>
+</td>
+</tr>
+</table>
 
-- Checked the engine against 7 synthetic scenarios and 42 automated tests.
+```txt
+THINK → BUILD → BREAK → DEBUG → SHIP → REPEAT
+```
 
-`Python` `FastAPI` `Next.js` `SQLite` · [Amazon Developer Hackathon submission](https://devpost.com/software/guardianmesh)
+</div>
 
-### [PrepWise AI](https://github.com/Naren-M-5/PrepWise-AI) · Study assistant
+---
 
-Built nine Flask endpoints that turn lecture PDFs into summaries, quizzes, flashcards, and revision plans. Local fallbacks keep study tools available when the Gemini API fails.
+<div align="center">
 
-`React` `TypeScript` `Flask` `Gemini API` · [Open the app](https://prep-wise-ai-roan.vercel.app/)
+## ⚙️ TECH STACK
 
-### [Support Triage Agent](https://github.com/Naren-M-5/support-triage-agent) · Offline ticket routing
+<p>Tools I use to build, experiment, solve and ship.</p>
 
-Built a Python command-line tool that searches each company's documentation separately, drafts responses from matching passages, and escalates high-risk or unsupported requests for human review.
+### AI / ML
 
-## More work
+<img src="https://skillicons.dev/icons?i=python" height="42" alt="Python" />
 
-[AI Career Copilot](https://github.com/Naren-M-5/AI-Career-Copilot) · [ArenaFlow AI](https://github.com/Naren-M-5/arenaflow-ai) · [Mantis Labs](https://mantislabs.netlify.app)
+<img src="https://img.shields.io/badge/LLM%20Applications-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/AI%20Agents-111827?style=for-the-badge&logo=googlegemini&logoColor=7C3AED" />
+<img src="https://img.shields.io/badge/RAG-0F172A?style=for-the-badge&logo=semanticweb&logoColor=06B6D4" />
+<img src="https://img.shields.io/badge/Gemini%20API-111827?style=for-the-badge&logo=googlegemini&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Machine%20Learning-0F172A?style=for-the-badge&logo=tensorflow&logoColor=F59E0B" />
+<img src="https://img.shields.io/badge/AI%20Automation-111827?style=for-the-badge&logo=zapier&logoColor=F97316" />
 
-![GitHub contribution activity](./assets/build-activity.svg)
+### Software Development
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,nodejs,express" height="42" alt="Software Development Stack" />
+
+`WEB APPLICATIONS • APIs • BACKEND SYSTEMS`
+
+### Programming
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts" height="42" alt="Programming Languages" />
+
+### Databases & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,vercel,gcp" height="42" alt="Databases and Cloud" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" height="42" alt="Developer Tools" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🚀 FEATURED PROJECTS
+
+<p>Selected projects where I turn ideas into working systems.</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### PrepWise AI
+
+AI-powered exam preparation assistant built to make studying sharper, faster and more structured.
+
+`TypeScript` `AI` `Web App` `Vercel`
+
+<a href="https://prep-wise-ai-roan.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://github.com/Naren-M-5/PrepWise-AI"><img src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</td>
+<td width="50%" valign="top">
+
+### ArenaFlow AI
+
+Smart fan experience platform using AI and Firebase to improve event and arena engagement.
+
+`React` `Firebase` `Gemini` `AI`
+
+<a href="https://arenaflow-ai.web.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=firebase&logoColor=white"></a>
+<a href="https://github.com/Naren-M-5/arenaflow-ai"><img src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### AI Career Copilot
+
+Agentic career platform designed to help users plan, improve and move smarter toward their goals.
+
+`AI Agents` `TypeScript` `Career Tech` `Vercel`
+
+<a href="https://ai-career-copilot-iaul-git-main-naren-ms-projects.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://github.com/Naren-M-5/AI-Career-Copilot"><img src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</td>
+<td width="50%" valign="top">
+
+### Support Triage Agent
+
+Offline terminal-based support triage system that classifies, routes and prioritizes support issues.
+
+`Python` `Automation` `CLI` `Agentic Workflow`
+
+<a href="https://github.com/Naren-M-5/support-triage-agent"><img src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🧠 PROBLEM SOLVING
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### LeetCode
+
+<img src="https://img.shields.io/badge/ACTIVE%20PRACTICE-F97316?style=for-the-badge&logo=leetcode&logoColor=white" />
+
+`DSA` `Algorithms` `Problem Solving`
+
+<sub>Profile link will be added once the exact LeetCode username is confirmed.</sub>
+
+</td>
+<td width="50%" align="center">
+
+### Codeforces
+
+<img src="https://img.shields.io/badge/STARTING%20SOON-2563EB?style=for-the-badge&logo=codeforces&logoColor=white" />
+
+`Competitive Programming` `Contests` `Optimization`
+
+<sub>COMING SOON</sub>
+
+</td>
+</tr>
+</table>
+
+`DSA • ALGORITHMS • PROBLEM SOLVING • OPTIMIZATION`
+
+```txt
+SOLVE → LEARN → OPTIMIZE
+```
+
+</div>
+
+---
+
+<div align="center">
+
+## ⚡ CONTRIBUTION BEAM
+
+<p>
+Every contribution fuels a bigger tomorrow.
+</p>
+
+<br>
+
+<img src="./assets/build-activity.svg"
+     width="100%"
+     alt="Naren M GitHub Build Activity" />
+
+<br>
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GITHUB STATS
+
+<p>
+A quick snapshot of my coding activity and language usage.
+</p>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Naren-M-5&theme=github_dark"
+  alt="GitHub Stats"
+  width="100%" />
+
+</td>
+<td width="50%" align="center">
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Naren-M-5&theme=github_dark"
+  alt="Top Languages"
+  width="100%" />
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Naren-M-5&theme=github_dark"
+  alt="GitHub Profile Details"
+  width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,45:2563EB,100:7C3AED&height=120&section=footer" width="100%" />
+
+</div>
