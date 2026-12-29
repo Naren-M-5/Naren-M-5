@@ -313,38 +313,58 @@ if not repos or not all_days:
     raise ValueError("Incomplete GitHub snapshot")
 languages = Counter(r["language"] for r in repos if r["language"])
 stats = user["contributionsCollection"]
-parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440">',
-         '<rect width="1000" height="440" rx="20" fill="#071426"/>']
-def label(x,y,value,size=17,color="#dbeafe",align="start"):
-    parts.append(f'<text x="{x}" y="{y}" fill="{color}" text-anchor="{align}" font-family="monospace" font-size="{size}">{escape(str(value))}</text>')
-
-label(32,40,"GITHUB  /  LAST 365 DAYS",19,"#22d3ee")
-label(963,40,stamp,16,"#94a3b8","end")
-for i,(title,key) in enumerate([("Commits","Commit"),("Pull requests","PullRequest"),("Issues","Issue"),("PR reviews","PullRequestReview")]):
-    x = 32 + i * 242
-    label(x,94,stats[f"total{key}Contributions"],34,"#f8fafc")
-    label(x,121,title,16,"#94a3b8")
-
-label(32,171,"PRIMARY LANGUAGES",18,"#22d3ee")
-label(32,197,f"{len(repos)} public repositories · forks excluded",15,"#94a3b8")
-for i,(lang,count) in enumerate(languages.most_common(5)):
-    y = 235 + 37*i
-    label(32,y,lang[:16])
-    parts.append(f'<rect x="215" y="{y-12}" width="{210*count/len(repos):.2f}" height="12" rx="6" fill="#38bdf8"/>')
-    label(465,y,count,17,"#c4b5fd","end")
+def dashboard(metrics,langs,repo_count,counts,stamp):
+    cyan,blue,purple='#51e4eb','#68aafa','#ba9aff'
+    white,dim='#f2f7ff','#afc2dc'
+    out=['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="848" viewBox="0 0 900 848"><defs><linearGradient id="panel" x2="1" y2=".5"><stop stop-color="#122441"/><stop offset="1" stop-color="#0a1124"/></linearGradient><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#c6acff"/><stop offset="1" stop-color="#7454df"/></linearGradient></defs>']
+    def box(x,y,w,h,c,r=8,stroke='none'):
+        out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}" stroke="{stroke}"/>')
+    def t(x,y,s,size=20,c=white,b=500,a='start'):
+        out.append(f'<text x="{x}" y="{y}" font-family="DejaVu Sans, sans-serif" font-size="{size}" font-weight="{b}" fill="{c}" text-anchor="{a}">{escape(str(s))}</text>')
+    def panel(y,h,title,note,color):
+        box(1,y,898,h,'url(#panel)',22,'#344968')
+        box(29,y+25,6,26,color,3)
+        t(50,y+47,title,26,white,700)
+        t(868,y+45,note,18,color,600,'end')
+    panel(1,212,'GitHub activity','LAST 365 DAYS',cyan)
+    for i,(k,v) in enumerate(zip(['Commits','Pull requests','Issues','PR reviews'],metrics)):
+        x=29+214*i
+        box(x,75,200,112,'#09152a',14,'#29405d')
+        t(x+18,128,v,40,[cyan,blue,purple,'#f8bc74'][i],700)
+        t(x+18,163,k,20,dim)
+    panel(231,258,'Primary languages',f'{repo_count} PUBLIC REPOS  /  NO FORKS',blue)
+    colors=[cyan,blue,purple,'#ffbb77']
+    data=langs[:3]
+    other=repo_count-sum(v for k,v in data)
+    if other:data.append(('Other / unlisted',other))
+    x=32
+    for i,(k,v) in enumerate(data):
+        w=836*v/repo_count
+        box(x,307,max(1,w-4),19,colors[i],6)
+        x+=w
+        y=365+i*min(43,99//max(1,len(data)-1))
+        box(33,y-15,14,14,colors[i],5)
+        t(64,y,k,21,white,600)
+        t(633,y,str(v)+' repo'+('s' if v!=1 else ''),19,dim,500,'end')
+        t(865,y,f'{100*v/repo_count:.1f}'.removesuffix('.0')+'%',22,colors[i],700,'end')
+    panel(507,339,'Weekly contributions','LAST 12 WEEKS',purple)
+    t(32,614,sum(counts),38,white,700)
+    t(40+27*len(str(sum(counts))),613,'contributions',21,dim)
+    t(866,610,stamp,17,dim,500,'end')
+    for i,v in enumerate(counts):
+        x=66+69.8*i
+        h=106*v/max(1,max(counts))
+        box(x-22,655,44,110,'#1c2b47',8)
+        box(x-22,765-max(4,h),44,max(4,h),'url(#bar)' if v else '#506484',min(8,max(2,h/2)))
+        t(x,747-h,v,19,white if v else dim,700,'middle')
+    t(33,813,'12 weeks ago',18,dim)
+    t(865,813,'Latest 7 days',18,purple,600,'end')
+    return ''.join(out)+'</svg>'
 
 days = sorted(all_days,key=lambda d:d["date"])[-84:]
 counts = [sum(d["contributionCount"] for d in days[i:i+7]) for i in range(0,len(days),7)]
-label(523,171,"CONTRIBUTIONS  /  12 WEEKS",18,"#22d3ee")
-label(523,197,"Seven-day totals · latest on the right",15,"#94a3b8")
-for i,n in enumerate(counts):
-    x = 540 + i*37
-    height = 133*n/max(1,max(counts))
-    parts.append(f'<rect x="{x-11}" y="{373-height}" width="22" height="{height}" rx="4" fill="#a78bfa"/>')
-    label(x,365-height,n,13,"#dbeafe","middle")
-label(523,404,f"{sum(counts)} contributions in the last 84 days",15,"#94a3b8")
-parts.append("</svg>")
-card = "".join(parts)
+metrics = [stats[f"total{key}Contributions"] for key in ("Commit", "PullRequest", "Issue", "PullRequestReview")]
+card = dashboard(metrics, languages.most_common(), len(repos), counts, stamp)
 ElementTree.fromstring(card)
 ElementTree.fromstring(svg)
 Path("assets/profile-stats.svg").write_text(card, encoding="utf-8")
