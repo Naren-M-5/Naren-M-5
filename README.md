@@ -17,13 +17,23 @@
 
 ## 👨‍💻 WHOAMI
 
-<img src="https://img.shields.io/badge/Applied%20AI%20%26%20Backend%20Developer-1D4ED8?style=for-the-badge" alt="Applied AI &amp; Backend Developer" />
+<br>
 
-I’m curious about how software works behind the scenes. I learn best by building things, experimenting and figuring out what I can improve.
+<img src="./assets/role.svg" width="364" alt="Applied AI &amp; Software Engineer" />
 
-**B.Tech CSBS · Panimalar Engineering College · Class of 2028**
+<br><br>
 
-Open to internships in Chennai, Bengaluru or remotely.
+I build AI-powered applications and reliable backend systems, with hands-on experience in Python, LLMs, AI agents, RAG and full-stack development. I’m eager to apply my skills to real-world engineering challenges, contribute to meaningful projects and grow alongside experienced engineers.
+
+<br>
+
+**🎓 B.Tech CSBS · Panimalar Engineering College · Class of 2028**
+
+📍 Chennai, India
+
+🟢 **Actively seeking AI/ML & Software Engineering Internships**
+
+<br>
 
 </div>
 
