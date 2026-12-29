@@ -24,69 +24,7 @@
 I build Python APIs and applied AI tools for payment recovery, home monitoring and study planning.  
 **Class of 2028** · Open to applied AI and software engineering internships.
 
-<table>
-<tr>
-<td align="center" width="25%">
-<b>AI/ML</b><br>
-<sub>Intelligent systems, agents, automation</sub>
-</td>
-<td align="center" width="25%">
-<b>Software</b><br>
-<sub>Web apps, APIs, backend systems</sub>
-</td>
-<td align="center" width="25%">
-<b>Problem Solving</b><br>
-<sub>DSA, algorithms, optimization</sub>
-</td>
-<td align="center" width="25%">
-<b>Building</b><br>
-<sub>Ideas into shipped products</sub>
-</td>
-</tr>
-</table>
 
-```txt
-THINK → BUILD → BREAK → DEBUG → SHIP → REPEAT
-```
-
-</div>
-
----
-
-<div align="center">
-
-## ⚙️ TECH STACK
-
-<p>Tools I use to build, experiment, solve and ship.</p>
-
-### AI / ML
-
-<img src="https://skillicons.dev/icons?i=python" height="42" alt="Python" />
-
-<img src="https://img.shields.io/badge/LLM%20Applications-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/AI%20Agents-111827?style=for-the-badge&logo=googlegemini&logoColor=7C3AED" />
-<img src="https://img.shields.io/badge/RAG-0F172A?style=for-the-badge&logo=semanticweb&logoColor=06B6D4" />
-<img src="https://img.shields.io/badge/Gemini%20API-111827?style=for-the-badge&logo=googlegemini&logoColor=8B5CF6" />
-<img src="https://img.shields.io/badge/Machine%20Learning-0F172A?style=for-the-badge&logo=tensorflow&logoColor=F59E0B" />
-<img src="https://img.shields.io/badge/AI%20Automation-111827?style=for-the-badge&logo=zapier&logoColor=F97316" />
-
-### Software Development
-
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,nodejs,express" height="42" alt="Software Development Stack" />
-
-`WEB APPLICATIONS • APIs • BACKEND SYSTEMS`
-
-### Programming
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts" height="42" alt="Programming Languages" />
-
-### Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,vercel,gcp" height="42" alt="Databases and Cloud" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" height="42" alt="Developer Tools" />
 
 </div>
 
@@ -102,9 +40,9 @@ THINK → BUILD → BREAK → DEBUG → SHIP → REPEAT
 <tr>
 <td width="50%" valign="top">
 
-### REWIND
+<a href="https://github.com/Naren-M-5/rewind"><img width="100%" src="./assets/projects/rewind.png" alt="REWIND"/></a>
 
-Recover timed-out payments by checking PayPal, merchant records and delivery receipts before retrying.
+Reconcile payment timeouts against merchant and delivery records. [Three PayPal Sandbox scenarios](https://github.com/Naren-M-5/rewind/tree/main/docs/sandbox-evidence) document recovery and refund decisions.
 
 `Python · FastAPI · Ollama`
 
@@ -114,7 +52,7 @@ Recover timed-out payments by checking PayPal, merchant records and delivery rec
 </td>
 <td width="50%" valign="top">
 
-### GuardianMesh
+<a href="https://github.com/Naren-M-5/GuardianMesh"><img width="100%" src="./assets/projects/GuardianMesh.png" alt="GuardianMesh"/></a>
 
 Trace three sensor alerts as one incident and see why the demo risk score rises from 27 to 89.
 
@@ -128,11 +66,11 @@ Trace three sensor alerts as one incident and see why the demo risk score rises 
 <tr>
 <td width="50%" valign="top">
 
-### PrepWise AI
+<a href="https://github.com/Naren-M-5/PrepWise-AI"><img width="100%" src="./assets/projects/PrepWise-AI.png" alt="PrepWise AI"/></a>
 
 Turn course PDFs into quizzes, flashcards and a revision plan for the time left before an exam.
 
-`TypeScript` `AI` `Web App` `Vercel`
+`TypeScript` `Flask` `Gemini`
 
 <a href="https://prep-wise-ai-roan.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"></a>
 <a href="https://github.com/Naren-M-5/PrepWise-AI"><img src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -140,7 +78,7 @@ Turn course PDFs into quizzes, flashcards and a revision plan for the time left 
 </td>
 <td width="50%" valign="top">
 
-### ArenaFlow AI
+<a href="https://github.com/Naren-M-5/arenaflow-ai"><img width="100%" src="./assets/projects/arenaflow-ai.png" alt="ArenaFlow AI"/></a>
 
 Compare simulated gate queues and view stadium congestion from fan and staff dashboards.
 
@@ -154,19 +92,18 @@ Compare simulated gate queues and view stadium congestion from fan and staff das
 <tr>
 <td width="50%" valign="top">
 
-### AI Career Copilot
+<a href="https://github.com/Naren-M-5/VotePath-AI"><img width="100%" src="./assets/projects/VotePath-AI.png" alt="VotePath AI"/></a>
 
-Agentic career platform designed to help users plan, improve and move smarter toward their goals.
+Explore voting procedures in English, Hindi and Tamil with a guided questionnaire and AI assistant.
 
-`AI Agents` `TypeScript` `Career Tech` `Vercel`
+`React` `Vite` `Gemini`
 
-<a href="https://ai-career-copilot-iaul-git-main-naren-ms-projects.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="https://github.com/Naren-M-5/AI-Career-Copilot"><img src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+[View source](https://github.com/Naren-M-5/VotePath-AI)
 
 </td>
 <td width="50%" valign="top">
 
-### Support Triage Agent
+<a href="https://github.com/Naren-M-5/support-triage-agent"><img width="100%" src="./assets/projects/support-triage-agent.png" alt="Support Triage Agent"/></a>
 
 Offline terminal-based support triage system that classifies, routes and prioritizes support issues.
 
@@ -177,6 +114,23 @@ Offline terminal-based support triage system that classifies, routes and priorit
 </td>
 </tr>
 </table>
+
+Also built [AI Career Copilot](https://github.com/Naren-M-5/AI-Career-Copilot) for résumé feedback and career planning.
+
+</div>
+
+---
+
+<div align="center">
+
+## ⚙️ TECH STACK
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,sqlite,react,ts,firebase,git,githubactions" alt="Python, FastAPI, Flask, SQLite, React, TypeScript, Firebase, Git and GitHub Actions" />
+
+**Applied AI** · RAG · Ollama · Gemini API · scikit-learn  
+**Backend** · Python · FastAPI · Flask · SQL · Pydantic  
+**Frontend** · React · TypeScript · Next.js  
+**Engineering** · pytest · GitHub Actions · Git
 
 </div>
 
@@ -262,3 +216,4 @@ Every contribution fuels a bigger tomorrow.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,45:2563EB,100:7C3AED&height=120&section=footer" width="100%" />
 
 </div>
+
