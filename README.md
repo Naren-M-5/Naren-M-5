@@ -15,11 +15,11 @@
 
 <div align="center">
 
-## WHOAMI
+## 👨‍💻 WHOAMI
 
-### Applied AI & Backend Developer
+<img src="https://img.shields.io/badge/Applied%20AI%20%26%20Backend%20Developer-1D4ED8?style=for-the-badge" alt="Applied AI &amp; Backend Developer" />
 
-I build Python APIs and AI tools for payment recovery, home monitoring and study planning.
+I’m curious about how software works behind the scenes. I learn best by building things, experimenting and figuring out what I can improve.
 
 **B.Tech CSBS · Panimalar Engineering College · Class of 2028**
 
