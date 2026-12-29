@@ -35,12 +35,17 @@ GOKU_MIME = mime_by_suffix[GOKU_FILE.suffix.lower()]
 GOKU_URI = f"data:{GOKU_MIME};base64," + base64.b64encode(GOKU_FILE.read_bytes()).decode("ascii")
 
 now = datetime.now(timezone.utc)
-start = now - timedelta(days=364)
+start = (now - timedelta(days=364)).replace(hour=0, minute=0, second=0, microsecond=0)
+stamp = now.astimezone(timezone(timedelta(hours=5, minutes=30))).strftime("%d %b %Y · %H:%M IST")
 
 query = """
 query($login:String!,$from:DateTime!,$to:DateTime!) {
   user(login:$login) {
     contributionsCollection(from:$from,to:$to) {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalIssueContributions
+      totalPullRequestReviewContributions
       contributionCalendar {
         totalContributions
         weeks {
@@ -211,8 +216,8 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGH
 <text x="35" y="48" font-family="monospace" font-size="17" font-weight="700" fill="#22d3ee">NAREN // BUILD SYSTEM</text>
 <text x="35" y="70" font-family="monospace" font-size="10" fill="#3b82f6">CODE &gt; LEARN &gt; BUILD &gt; REPEAT</text>
 
-<text x="600" y="49" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#e2e8f0">LIVE CONTRIBUTION GRID</text>
-<text x="600" y="74" text-anchor="middle" font-family="monospace" font-size="12" fill="#94a3b8">REAL GITHUB DATA - ENERGY SWEEP</text>
+<text x="600" y="49" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#e2e8f0">CONTRIBUTION GRID</text>
+<text x="600" y="74" text-anchor="middle" font-family="monospace" font-size="12" fill="#94a3b8">UPDATED {stamp}</text>
 
 <rect x="982" y="27" width="178" height="56" rx="10" fill="#07111f" stroke="#0ea5e9"/>
 <text x="997" y="50" font-family="monospace" font-size="12" font-weight="700" fill="#22d3ee">POWER MODE</text>
@@ -285,3 +290,61 @@ print(f"Generated {OUT}")
 print(f"Active days: {active_days}")
 print(f"Total contributions: {total}")
 print(f"Current streak: {streak}")
+
+from collections import Counter
+from html import escape
+from xml.etree import ElementTree
+
+repos = []
+page = 1
+while True:
+    endpoint = f"https://api.github.com/users/{USER}/repos?type=owner&per_page=100&page={page}"
+    request = urllib.request.Request(endpoint, headers={
+        "Authorization": f"Bearer {TOKEN}", "User-Agent": "ProfileStats"
+    })
+    with urllib.request.urlopen(request, timeout=30) as response:
+        batch = json.load(response)
+    repos.extend(r for r in batch if not r["private"] and not r["fork"])
+    if len(batch) < 100:
+        break
+    page += 1
+
+if not repos or not all_days:
+    raise ValueError("Incomplete GitHub snapshot")
+languages = Counter(r["language"] for r in repos if r["language"])
+stats = user["contributionsCollection"]
+parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440">',
+         '<rect width="1000" height="440" rx="20" fill="#071426"/>']
+def label(x,y,value,size=17,color="#dbeafe",align="start"):
+    parts.append(f'<text x="{x}" y="{y}" fill="{color}" text-anchor="{align}" font-family="monospace" font-size="{size}">{escape(str(value))}</text>')
+
+label(32,40,"GITHUB  /  LAST 365 DAYS",19,"#22d3ee")
+label(963,40,stamp,16,"#94a3b8","end")
+for i,(title,key) in enumerate([("Commits","Commit"),("Pull requests","PullRequest"),("Issues","Issue"),("PR reviews","PullRequestReview")]):
+    x = 32 + i * 242
+    label(x,94,stats[f"total{key}Contributions"],34,"#f8fafc")
+    label(x,121,title,16,"#94a3b8")
+
+label(32,171,"PRIMARY LANGUAGES",18,"#22d3ee")
+label(32,197,f"{len(repos)} public repositories · forks excluded",15,"#94a3b8")
+for i,(lang,count) in enumerate(languages.most_common(5)):
+    y = 235 + 37*i
+    label(32,y,lang[:16])
+    parts.append(f'<rect x="215" y="{y-12}" width="{210*count/len(repos):.2f}" height="12" rx="6" fill="#38bdf8"/>')
+    label(465,y,count,17,"#c4b5fd","end")
+
+days = sorted(all_days,key=lambda d:d["date"])[-84:]
+counts = [sum(d["contributionCount"] for d in days[i:i+7]) for i in range(0,len(days),7)]
+label(523,171,"CONTRIBUTIONS  /  12 WEEKS",18,"#22d3ee")
+label(523,197,"Seven-day totals · latest on the right",15,"#94a3b8")
+for i,n in enumerate(counts):
+    x = 540 + i*37
+    height = 133*n/max(1,max(counts))
+    parts.append(f'<rect x="{x-11}" y="{373-height}" width="22" height="{height}" rx="4" fill="#a78bfa"/>')
+    label(x,365-height,n,13,"#dbeafe","middle")
+label(523,404,f"{sum(counts)} contributions in the last 84 days",15,"#94a3b8")
+parts.append("</svg>")
+card = "".join(parts)
+ElementTree.fromstring(card)
+ElementTree.fromstring(svg)
+Path("assets/profile-stats.svg").write_text(card, encoding="utf-8")
