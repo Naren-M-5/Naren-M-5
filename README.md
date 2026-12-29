@@ -21,8 +21,8 @@
 
 ### 3rd-year B.Tech CSBS student at Panimalar Engineering College, Chennai 🇮🇳
 
-I build software and AI-powered systems — turning ideas into working products.  
-Currently focused on **AI/ML**, **Software Engineering**, **AI Agents**, **DSA** and **Problem Solving**.
+I build Python APIs and applied AI tools for payment recovery, home monitoring and study planning.  
+**Class of 2028** · Open to applied AI and software engineering internships.
 
 <table>
 <tr>
@@ -96,15 +96,41 @@ THINK → BUILD → BREAK → DEBUG → SHIP → REPEAT
 
 ## 🚀 FEATURED PROJECTS
 
-<p>Selected projects where I turn ideas into working systems.</p>
+<p>Explore the demos, technical decisions and source code.</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
+### REWIND
+
+Recover timed-out payments by checking PayPal, merchant records and delivery receipts before retrying.
+
+`Python · FastAPI · Ollama`
+
+<a href="https://devpost.com/software/rewind-evidence-first-payment-recovery"><img alt="Devpost" src="https://img.shields.io/badge/DEVPOST-06B6D4?style=for-the-badge"></a>
+<a href="https://github.com/Naren-M-5/rewind"><img alt="Source" src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</td>
+<td width="50%" valign="top">
+
+### GuardianMesh
+
+Trace three sensor alerts as one incident and see why the demo risk score rises from 27 to 89.
+
+`Python · Next.js · SQLite`
+
+<a href="https://devpost.com/software/guardianmesh"><img alt="Devpost" src="https://img.shields.io/badge/DEVPOST-06B6D4?style=for-the-badge"></a>
+<a href="https://github.com/Naren-M-5/GuardianMesh"><img alt="Source" src="https://img.shields.io/badge/SOURCE-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### PrepWise AI
 
-AI-powered exam preparation assistant built to make studying sharper, faster and more structured.
+Turn course PDFs into quizzes, flashcards and a revision plan for the time left before an exam.
 
 `TypeScript` `AI` `Web App` `Vercel`
 
@@ -116,7 +142,7 @@ AI-powered exam preparation assistant built to make studying sharper, faster and
 
 ### ArenaFlow AI
 
-Smart fan experience platform using AI and Firebase to improve event and arena engagement.
+Compare simulated gate queues and view stadium congestion from fan and staff dashboards.
 
 `React` `Firebase` `Gemini` `AI`
 
@@ -170,18 +196,18 @@ Offline terminal-based support triage system that classifies, routes and priorit
 
 `DSA` `Algorithms` `Problem Solving`
 
-<sub>Profile link will be added once the exact LeetCode username is confirmed.</sub>
+<sub><a href="https://leetcode.com/u/Naren-M/">View my LeetCode profile</a></sub>
 
 </td>
 <td width="50%" align="center">
 
 ### Codeforces
 
-<img src="https://img.shields.io/badge/STARTING%20SOON-2563EB?style=for-the-badge&logo=codeforces&logoColor=white" />
+<img src="https://img.shields.io/badge/CODEFORCES-2563EB?style=for-the-badge&logo=codeforces&logoColor=white" />
 
 `Competitive Programming` `Contests` `Optimization`
 
-<sub>COMING SOON</sub>
+<sub><a href="https://codeforces.com/profile/Naren_M">View my Codeforces profile</a></sub>
 
 </td>
 </tr>
