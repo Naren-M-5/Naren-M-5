@@ -15,14 +15,13 @@
 
 <div align="center">
 
-<img src="./assets/whoami.svg" width="100%" alt="Applied AI and Backend Developer · Open to internships" />
+### Applied AI & Backend Developer
 
-I build Python APIs and AI tools that help people investigate payment timeouts, understand home sensor alerts and plan study sessions.
+I build Python APIs and AI tools for payment recovery, home monitoring and study planning.
 
-**B.Tech in Computer Science and Business Systems · Class of 2028**  
-Panimalar Engineering College · Chennai, India
+**B.Tech CSBS · Panimalar Engineering College · Class of 2028**
 
-**Seeking applied AI and software engineering internships** in Chennai, Bengaluru or remotely.
+Open to internships in Chennai, Bengaluru or remotely.
 
 </div>
 
